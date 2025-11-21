@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aboutus</title>
+    <link rel="stylesheet" href="stylecontact.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="container navbar navbar-expand-lg px-0 text-white">
+            <a class="navbar-brand" href="#">Thememarket</a>
+
+            <!-- desktop icons (visible on lg and up) -->
+
+
+            <!-- Toggler -->
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fs-3">☰</span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <!-- dropdown with hover on desktop -->
+                    <li class="nav-item dropdown dropdown-hover">
+                        <a class="nav-link dropdown-toggle" href="#" id="themesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Themes
+                        </a>
+                        <ul class="dropdown-menu shadow-sm" aria-labelledby="themesDropdown">
+                            <li><a class="dropdown-item" href="#">Business Themes</a></li>
+                            <li><a class="dropdown-item" href="#">Portfolio Themes</a></li>
+                            <li><a class="dropdown-item" href="#">E-commerce Themes</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-hover">
+                        <a class="nav-link dropdown-toggle" href="#" id="templatesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Templates
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="templatesDropdown">
+                            <li><a class="dropdown-item" href="#">HTML Templates</a></li>
+                            <li><a class="dropdown-item" href="#">React Templates</a></li>
+                            <li><a class="dropdown-item" href="#">Bootstrap Templates</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutus.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="nav-icons-desktop d-none d-lg-flex ms-auto me-3">
+                    <a href="#" id="openPopupLink">
+        <i class="bi bi-person-circle" title="Account"></i>
+    </a>
+                    <a href="addcart.html">
+                        <i class="bi bi-cart3" title="Cart"></i></a>
+                </div>
+                
+                <div class="d-lg-none collapse-icons">
+                    <!-- <a href="#" class="text-decoration-none"><i class="bi bi-person-circle"></i> <span
+                            class="ms-1">Account</span></a> -->
+
+                            <a href="#" id="openPopupLink">
+        <i class="bi bi-person-circle" title="Account"></i>
+    </a>
+                    <a href="addcart.html" class="text-decoration-none"><i class="bi bi-cart3"></i> <span
+                            class="ms-1"></span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero-section">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>We'd Love to Hear From You</h1>
+
+            <div class="search-box">
+                <i class="search-icon">&#128269;</i>
+                <input type="text" placeholder="Search for WordPress, E commerce..." />
+                <button>Search</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="contact-section">
+        <h2>Get In Touch</h2>
+        <p class="subtitle">
+            Have questions or need assistance? We're here to help. Reach out to us through any
+            of the following channels.
+        </p>
+
+        <div class="contact-cards">
+
+            <!-- Card 1 -->
+            <div class="contact-card">
+                <div class="icon-circle">
+                    <i class="icon">✉️</i>
+                </div>
+                <h3>Email Us</h3>
+                <p>Our team is here to help</p>
+                <p class="contact-info">support@marketplace.com</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="contact-card">
+                <div class="icon-circle">
+                    <i class="icon">📞</i>
+                </div>
+                <h3>Call Us</h3>
+                <p>Mon-Fri from 9am to 6pm</p>
+                <p class="contact-info">+1 (555) 123-4567</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="contact-card">
+                <div class="icon-circle">
+                    <i class="icon">💬</i>
+                </div>
+                <h3>Live Chat</h3>
+                <p>Get instant support</p>
+                <p class="contact-info">Average response: 2 minutes</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="message-section">
+        <h2>Send Us a Message</h2>
+        <p class="msg-subtitle">
+            Fill out the form below and we’ll get back to you as soon as possible.
+        </p>
+
+        <form class="message-form">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="">
+                </div>
+            </div>
+
+            <div class="form-group full">
+                <label>Email Address</label>
+                <input type="email" placeholder="">
+            </div>
+
+            <div class="form-group full">
+                <label>Message</label>
+                <textarea rows="5"></textarea>
+            </div>
+
+            <button class="send-btn">Send Message</button>
+        </form>
+    </section>
+
+    <section class="faq-section">
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+        <p class="faq-subtitle">Quick answers to common questions</p>
+
+        <div class="faq-container">
+
+            <div class="faq-box">
+                <button class="faq-question">
+                    <span>What are your support hours?</span>
+                    <i class="arrow">⌄</i>
+                </button>
+                <div class="faq-answer">
+                    Our support team is available Monday through Friday, 9:00 AM to 6:00 PM EST.
+                    We also monitor emails on weekends and will respond as soon as possible.
+                </div>
+            </div>
+
+            <div class="faq-box">
+                <button class="faq-question">
+                    <span>How quickly will I get a response?</span>
+                    <i class="arrow">⌄</i>
+                </button>
+                <div class="faq-answer">
+                    Response times vary by department: Sales inquires within 2 hours, Support tickets within 4 hours,
+                    and General inquires within 24 hours during business days.
+                </div>
+            </div>
+
+            <div class="faq-box">
+                <button class="faq-question">
+                    <span>Do you offer phone support?</span>
+                    <i class="arrow">⌄</i>
+                </button>
+                <div class="faq-answer">
+                    Yes, we provide phone support for priority users and clients on our premium plans. Standard users
+                    can reach us through email or chat, but phone appointments can be scheduled if the issue requires a
+                    direct conversation.
+                </div>
+            </div>
+
+            <div class="faq-box">
+                <button class="faq-question">
+                    <span>Can I upgrade my plan later?</span>
+                    <i class="arrow">⌄</i>
+                </button>
+                <div class="faq-answer">
+                    Absolutely! You can book a demo or one-on-one consultation with our team at any time. Simply choose
+                    your preferred
+                    date, and we will walk you through all the features and answer any questions you may have.
+                </div>
+            </div>
+
+            <div class="faq-box">
+                <button class="faq-question">
+                    <span>Is there a refund policy?</span>
+                    <i class="arrow">⌄</i>
+                </button>
+                <div class="faq-answer">
+                    Yes, we offer a refund policy for eligible purchases. If you are not satisfied with your order, you
+                    can request a refund within 14 days of the purchase date. Once your request is reviewed and
+                    approved,
+                    the refund will be processed back to your original payment method within 5 to 7 business days.
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="help-center-btn">
+        <a href="#">Visit help Center</a>
+    </div>
+
+    <div class="help-box">
+        <div class="help-icon">
+            ✔
+        </div>
+
+        <h2 class="help-title">We're Here to Help</h2>
+
+        <p class="help-desc">
+            Our dedicated support team is committed to providing you with the best
+            experience. Whether you need technical assistance, have sales questions,
+            or just want to say hello, we're always happy to hear from you.
+        </p>
+
+        <div class="help-features">
+
+            <div class="feature-item">
+                <span class="check">✔</span>
+                <p>24-hour response time</p>
+            </div>
+
+            <div class="feature-item">
+                <span class="check">✔</span>
+                <p>Expert support team</p>
+            </div>
+
+            <div class="feature-item">
+                <span class="check">✔</span>
+                <p>Multiple contact options</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+<div class="modal-box" id="modalBox">
+    <span class="close-btn" id="closeModal">&times;</span>
+    <div class="left-side">
+        <div class="circle big"></div>
+        <div class="circle small"></div>
+    </div>
+    <div class="content">
+        <h2>Sign In to ThemeMarket</h2>
+        <input class="input-field" type="text" placeholder="Email Address">
+        <input class="input-field" type="password" placeholder="Password">
+        <div class="terms">
+            <input type="checkbox" id="remember">
+            <label for="remember">Remember me</label>
+        </div>
+        <button class="create-btn">Sign In</button>
+        <button class="google-btn">Sign in with Google</button>
+        <div class="divide"><span>or</span></div>
+        <p class="text-center">New here? <a href="#">Create Account</a></p>
+    </div>
+</div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Column 1 -->
+            <div class="footer-col">
+                <h2 class="footer-logo">ThemeMarket</h2>
+                <a href="#">All Items</a>
+                <a href="#">WordPress Themes</a>
+                <a href="#">HTML Templates</a>
+                <a href="#">UI Templates</a>
+                <a href="#">Plugins</a>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="footer-col">
+                <h3>Company</h3>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+                <a href="#">Press</a>
+                <a href="#">Blog</a>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="footer-col">
+                <h3>Support</h3>
+                <a href="#">Help Center</a>
+                <a href="#">Documentation</a>
+                <a href="#">Forums</a>
+                <a href="#">Contact Support</a>
+            </div>
+
+            <!-- Column 4 -->
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">License Agreement</a>
+
+                <div class="footer-social">
+                    <div class="social-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.7-3.9c1.1 0 2.2.1 2.5.1v2.8h-1.7c-1.3 0-1.8.8-1.8 1.7V12H17l-.5 3h-3v7A10 10 0 0 0 22 12" />
+                        </svg>
+                    </div>
+                    <div class="social-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.6 0 3 1.4 3 3v10c0 1.6-1.4 3-3 3H7c-1.6 0-3-1.4-3-3V7c0-1.6 1.4-3 3-3h10zm-5 3.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 7A2.5 2.5 0 1 1 14.5 12 2.5 2.5 0 0 1 12 14.5zM17 6.3a1.2 1.2 0 1 1-1.2 1.2A1.2 1.2 0 0 1 17 6.3z" />
+                        </svg>
+                    </div>
+                    <div class="social-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.9 2H22l-7.5 8 8.3 12h-6.5l-5-7-5.5 7H2l8.2-9.5L2.3 2h6.6l4.3 6z" />
+                        </svg>
+                    </div>
+                    <div class="social-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6a2.5 2.5 0 0 1 2.48-2.5zM3 8h4v12H3zm7 0h4v1.7c.6-1 2-2 4.2-2 4.5 0 5.8 3 5.8 6.8V20h-4v-5.3c0-1.7-.2-4-2.7-4s-3.1 1.8-3.1 3.9V20h-4z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <hr>
+
+        <p class="footer-copy">© 2025 ThemeMarket. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="contact.js"></script>
+</body>
+
+</html>

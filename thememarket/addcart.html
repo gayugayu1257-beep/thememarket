@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addtocart</title>
+    <link rel="stylesheet" href="addcart.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Thememarket</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+
+                <li><a href="index.html">Home</a></li>
+
+                <li class="dropdown">
+                    <a href="themes.html">Themes</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">WordPress Themes</a></li>
+                        <li><a href="#">Shopify Themes</a></li>
+                        <li><a href="#">HTML Templates</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="templates.html">Templates</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Business Templates</a></li>
+                        <li><a href="#">Portfolio Templates</a></li>
+                        <li><a href="#">Blog Templates</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+          <div class="nav-icons">
+    <!-- User icon -->
+    <svg class="icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" stroke="#6df436" stroke-width="2" fill="none" />
+        <path d="M4 20c0-4 4-6 8-6s8 2 8 6" stroke="#6df436" stroke-width="2" fill="none" />
+    </svg>
+
+    <!-- Cart icon with badge -->
+    <div class="cart-container">
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M6 6h15l-2 12H7L6 6z" stroke="#6df436" stroke-width="2" fill="none" />
+            <circle cx="9" cy="20" r="1" fill="#6df436" />
+            <circle cx="18" cy="20" r="1" fill="#6df436" />
+        </svg>
+        <span class="cart-badge">4</span>
+    </div>
+</div>
+
+
+        </nav>
+    </header>
+
+    <section class="hero-banner">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-title">We’d Love to Hear From You</h1>
+
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input type="text" placeholder="Search for WordPress, E commerce..." />
+      <button class="search-btn">Search</button>
+    </div>
+  </div>
+</section>
+
+<div class="cart-title-section">
+        <h1>Shopping Cart</h1>
+    </div>
+<div class="cart-container">
+
+    <!-- LEFT SIDE CART ITEMS -->
+    <div class="cart-left">
+
+        <div class="cart-header">
+            <button class="green-btn">Continue Shopping</button>
+            <button class="grey-btn">Empty Cart</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+    </div>
+
+    <!-- RIGHT SIDE TOTAL BOX -->
+    <div class="cart-right">
+        <div class="total-box">
+            <h4>Your Cart Total</h4>
+
+            <div class="total-price">
+                US$ <span id="totalAmount">0</span>
+            </div>
+
+            <p class="saving">Total Saving $19</p>
+
+            <button class="checkout-btn" onclick="goCheckout()">Secure Checkout</button>
+
+            <p class="note">Price displayed excludes any applicable taxes and a handling fee.</p>
+        </div>
+    </div>
+
+</div>
+
+
+<script src="addcart.js"></script>
+
+</body>
+</html>
+
+
+
+
